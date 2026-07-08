@@ -1,0 +1,18 @@
+
+
+Bug Found:
+The program calculated the total directly without validating the input.
+
+Solution:
+Created calculate_total() function to validate:
+- Price must be greater than 0.
+- Quantity must be greater than 0.
+- Return "invalid price" for invalid price.
+- Return "invalid quantity" for invalid quantity.
+- Otherwise return price * quantity.
+
+Testing:
+pytest
+
+Result:
+5 tests passed successfully.
